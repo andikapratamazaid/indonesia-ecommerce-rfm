@@ -1,0 +1,88 @@
+pelanggan_id,recency,frequency,monetary,R_score,F_score,M_score,RFM_score,segment,kota,provinsi
+1,46,3,245000.0,5,5,5,555,Champions,Jakarta Pusat,DKI Jakarta
+2,43,3,290000.0,5,5,5,555,Champions,Bandung,Jawa Barat
+3,40,3,321000.0,5,5,5,555,Champions,Surabaya,Jawa Timur
+4,37,3,184000.0,5,5,3,553,Champions,Medan,Sumatera Utara
+5,676,1,95000.0,1,1,1,111,Lost,Yogyakarta,DI Yogyakarta
+6,31,2,213000.0,5,3,4,534,Loyal Customers,Semarang,Jawa Tengah
+7,28,3,287000.0,5,5,5,555,Champions,Makassar,Sulawesi Selatan
+8,25,3,226000.0,5,5,5,555,Champions,Palembang,Sumatera Selatan
+9,22,3,419000.0,5,5,5,555,Champions,Bogor,Jawa Barat
+10,658,1,62000.0,1,1,1,111,Lost,Denpasar,Bali
+11,16,3,277000.0,5,5,5,555,Champions,Jakarta Barat,DKI Jakarta
+12,13,3,217000.0,5,5,4,554,Champions,Padang,Sumatera Barat
+13,10,3,354000.0,5,5,5,555,Champions,Bandung,Jawa Barat
+14,7,2,125000.0,5,3,1,531,Loyal Customers,Malang,Jawa Timur
+15,645,1,125000.0,1,1,1,111,Lost,Banjarmasin,Kalimantan Selatan
+16,1,3,311000.0,5,5,5,555,Champions,Manado,Sulawesi Utara
+17,315,2,171000.0,1,3,2,132,Cant Lose Them,Aceh Besar,Aceh
+18,312,2,145000.0,1,3,2,132,Cant Lose Them,Tangerang,Banten
+19,309,2,243000.0,1,3,5,135,Cant Lose Them,Pekanbaru,Riau
+21,303,2,189000.0,1,3,3,133,Cant Lose Them,Banda Aceh,Aceh
+22,300,2,168000.0,1,3,2,132,Cant Lose Them,Cirebon,Jawa Barat
+23,297,2,233000.0,1,3,5,135,Cant Lose Them,Balikpapan,Kalimantan Timur
+24,294,2,137000.0,1,3,1,131,Cant Lose Them,Samarinda,Kalimantan Timur
+26,288,2,207000.0,1,3,4,134,Cant Lose Them,Jakarta Pusat,DKI Jakarta
+27,285,2,166000.0,1,3,2,132,Cant Lose Them,Jakarta Barat,DKI Jakarta
+28,282,2,226000.0,1,3,5,135,Cant Lose Them,Bandung,Jawa Barat
+29,279,2,116000.0,1,3,1,131,Cant Lose Them,Surabaya,Jawa Timur
+31,273,2,234000.0,1,3,5,135,Cant Lose Them,Yogyakarta,DI Yogyakarta
+32,270,2,154000.0,1,3,2,132,Cant Lose Them,Makassar,Sulawesi Selatan
+33,267,2,181000.0,1,3,3,133,Cant Lose Them,Semarang,Jawa Tengah
+34,264,2,131000.0,2,3,1,231,At Risk,Palembang,Sumatera Selatan
+36,258,2,217000.0,2,3,4,234,At Risk,Banda Aceh,Aceh
+37,255,2,171000.0,2,3,2,232,At Risk,Malang,Jawa Timur
+38,252,2,172000.0,2,3,3,233,At Risk,Yogyakarta,DI Yogyakarta
+39,249,2,174000.0,2,3,3,233,At Risk,Manado,Sulawesi Utara
+41,243,2,220000.0,2,3,4,234,At Risk,Semarang,Jawa Tengah
+42,240,2,175000.0,2,3,3,233,At Risk,Banjarmasin,Kalimantan Selatan
+43,237,2,195000.0,2,3,4,234,At Risk,Denpasar,Bali
+44,234,2,174000.0,2,3,3,233,At Risk,Ambon,Maluku
+46,228,2,197000.0,2,3,4,234,At Risk,Solo,Jawa Tengah
+47,225,2,193000.0,2,3,3,233,At Risk,Kediri,Jawa Timur
+48,222,2,145000.0,2,3,2,232,At Risk,Jambi,Jambi
+49,219,2,168000.0,2,3,2,232,At Risk,Bandar Lampung,Lampung
+51,213,2,195000.0,2,3,4,234,At Risk,Pontianak,Kalimantan Barat
+52,210,2,163000.0,2,3,2,232,At Risk,Makassar,Sulawesi Selatan
+53,207,2,248000.0,2,3,5,235,At Risk,Manado,Sulawesi Utara
+54,204,2,122000.0,2,3,1,231,At Risk,Pekanbaru,Riau
+56,198,2,195000.0,3,3,4,334,Loyal Customers,Palu,Sulawesi Tengah
+57,195,2,169000.0,3,3,2,332,Loyal Customers,Banjarmasin,Kalimantan Selatan
+58,192,2,225000.0,3,3,4,334,Loyal Customers,Medan,Sumatera Utara
+59,189,2,118000.0,3,3,1,331,Loyal Customers,Denpasar,Bali
+61,183,2,211000.0,3,3,4,334,Loyal Customers,Bandung,Jawa Barat
+62,180,2,163000.0,3,3,2,332,Loyal Customers,Makassar,Sulawesi Selatan
+63,177,2,189000.0,3,3,3,333,Loyal Customers,Padang,Sumatera Barat
+64,174,2,132000.0,3,3,1,331,Loyal Customers,Bandung,Jawa Barat
+66,168,2,236000.0,3,3,5,335,Loyal Customers,Banjarmasin,Kalimantan Selatan
+67,165,2,175000.0,3,3,3,333,Loyal Customers,Manado,Sulawesi Utara
+68,162,2,147000.0,3,3,2,332,Loyal Customers,Aceh Besar,Aceh
+69,159,2,211000.0,3,3,4,334,Loyal Customers,Tangerang,Banten
+71,153,2,184000.0,3,3,3,333,Loyal Customers,Balikpapan,Kalimantan Timur
+72,150,2,167000.0,3,3,2,332,Loyal Customers,Samarinda,Kalimantan Timur
+73,147,2,231000.0,3,3,5,335,Loyal Customers,Jakarta Selatan,DKI Jakarta
+74,144,2,123000.0,3,3,1,331,Loyal Customers,Jakarta Pusat,DKI Jakarta
+76,138,2,216000.0,3,3,4,334,Loyal Customers,Semarang,Jawa Tengah
+77,135,2,178000.0,3,3,3,333,Loyal Customers,Palembang,Sumatera Selatan
+78,132,2,191000.0,4,3,3,433,Loyal Customers,Pekanbaru,Riau
+79,129,2,107000.0,4,3,1,431,Loyal Customers,Banda Aceh,Aceh
+81,122,2,241000.0,4,3,5,435,Loyal Customers,Yogyakarta,DI Yogyakarta
+82,119,2,166000.0,4,3,2,432,Loyal Customers,Manado,Sulawesi Utara
+83,116,2,149000.0,4,3,2,432,Loyal Customers,Padang,Sumatera Barat
+84,113,2,217000.0,4,3,4,434,Loyal Customers,Semarang,Jawa Tengah
+86,107,2,185000.0,4,3,3,433,Loyal Customers,Denpasar,Bali
+87,104,2,201000.0,4,3,4,434,Loyal Customers,Ambon,Maluku
+88,101,2,131000.0,4,3,1,431,Loyal Customers,Tegal,Jawa Tengah
+89,98,2,143000.0,4,3,1,431,Loyal Customers,Solo,Jawa Tengah
+91,91,2,173000.0,4,3,3,433,Loyal Customers,Jambi,Jambi
+92,88,2,155000.0,4,3,2,432,Loyal Customers,Bandar Lampung,Lampung
+93,85,2,253000.0,4,3,5,435,Loyal Customers,Banda Aceh,Aceh
+94,82,2,107000.0,4,3,1,431,Loyal Customers,Pontianak,Kalimantan Barat
+96,76,2,191000.0,4,3,3,433,Loyal Customers,Manado,Sulawesi Utara
+97,73,2,165000.0,4,3,2,432,Loyal Customers,Pekanbaru,Riau
+98,70,2,221000.0,4,3,4,434,Loyal Customers,Semarang,Jawa Tengah
+99,67,2,115000.0,5,3,1,531,Loyal Customers,Palu,Sulawesi Tengah
+101,61,2,209000.0,5,3,4,534,Loyal Customers,Medan,Sumatera Utara
+102,58,2,159000.0,5,3,2,532,Loyal Customers,Denpasar,Bali
+103,55,2,185000.0,5,3,3,533,Loyal Customers,Jakarta Barat,DKI Jakarta
+104,52,2,129000.0,5,3,1,531,Loyal Customers,Bandung,Jawa Barat
