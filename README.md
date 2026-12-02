@@ -58,7 +58,7 @@ Two Kaggle datasets, two lenses on Indonesian online retail: a marketplace order
 
 ## Run it
 
-- **On Kaggle:** create a notebook, attach both datasets above, and upload `notebooks/indonesia_ecommerce_sales_shipping_rfm.ipynb`. The loader searches `/kaggle/input/**` automatically.
+- **On Kaggle:** run the published notebook, [Indonesia E-Commerce: Sales, Shipping & RFM](https://www.kaggle.com/code/andikapratamazaid/indonesia-e-commerce-sales-shipping-rfm) (both datasets above attached; the loader searches `/kaggle/input/**` automatically).
 - **Locally:** place `all_months_clean.csv` under `data/baki/` and the four CSVs under `data/bpras/`, then run the notebook, or run `python3 analysis.py` to regenerate every chart and the numbers in `outputs/findings.json`.
 
 ## Files
